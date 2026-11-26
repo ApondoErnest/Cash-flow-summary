@@ -13,6 +13,7 @@ services:
       args:
         APP_IMAGE: cashflow-summary-app:latest
     image: cashflow-summary-nginx:latest
+    restart: unless-stopped
     depends_on:
       app:
         condition: service_started
